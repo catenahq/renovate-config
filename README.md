@@ -15,7 +15,7 @@ cooldown, GitHub Actions SHA-pinning, CVE fast-track).
 The sibling pins in `.github/catenahq.lock` (lines `catenahq/<repo> <40-hex sha> #
 <branch>`) move through pull requests, with no release-age wait and one group per
 source repository. `catenahq/**` `uses:` refs are pinned to a digest and take digest updates the same
-way, and digest updates of `marcusquinn/aidevops` are on. Auto-merge is handed to the platform
+way, except `catenahq/contracts`, whose refs may stay at `@main`, and digest updates of `marcusquinn/aidevops` are on. Auto-merge is handed to the platform
 (`platformAutomerge`).
 
 In `ci/run`, a `# renovate: datasource=... depName=...` comment above a `*_VERSION=` line, or
